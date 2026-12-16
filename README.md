@@ -1,6 +1,8 @@
 # Buenas, soy Antonio!
  
 **Soy Analista Programador Universitario** y estudiante que está finalizando 5to año de la **Licenciatura en Ciencias de la Computación** en la Universidad Nacional del Comahue (Neuquén). 
+
+A la par de mis estudios y proyectos, me desempeño como **Ayudante de Cátedra en el área de Redes de Computadoras** en la Facultad de Informática de la UNCo, acompañando a estudiantes en clases prácticas y consultas. Además, complementé mi formación en la **Escuela de Ciencias Informáticas (ECI 2026, UBA)** con cursos de IA generativa y de pruebas criptográficas de conocimiento cero.
  
 Me interesan el **desarrollo backend** y el **Machine Learning**: sigo aprendiendo en los dos y busco mi primera experiencia laboral en esas áreas.
  
